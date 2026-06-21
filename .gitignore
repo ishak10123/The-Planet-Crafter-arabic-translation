@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually PyInstaller writes to a directory alongside the script.
+*.manifest
+*.spec
+
+# Game Backups & Assets (Crucial to ignore these large files)
+*.assets.bak
+*.bak
+*.log
+*.tmp
+Planet_Crafter_Arabic_Translation_v1.0/
+Planet_Crafter_Arabic_Translation_v1.0.zip
+
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

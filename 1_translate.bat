@@ -1,0 +1,2 @@
+python translate_planet_crafter.py
+pause
